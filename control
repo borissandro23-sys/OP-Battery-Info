@@ -1,0 +1,9 @@
+Package: com.borissandro23.opbatteryinfo
+Name: OP Battery Info
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Extended battery information inside iOS Settings.
+Maintainer: borissandro23-sys
+Author: borissandro23-sys
+Section: Tweaks
+Depends: firmware (>= 15.0)
