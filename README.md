@@ -48,4 +48,4 @@ This is the first development foundation, not a finished installable release.
 
 Requires Theos and an iOS SDK. Build with make clean package and THEOS_PACKAGE_SCHEME=rootless.
 
-The package has not yet been compiled or tested on a device.
+The repository now includes a GitHub Actions workflow that builds the rootless .deb on pushes to main. The first CI result is pending. The package has not yet been tested on a device.
