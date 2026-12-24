@@ -71,6 +71,16 @@ static NSNumber *OPNumberFromDictionary(NSDictionary *dict, NSArray<NSString *> 
     return [NSString stringWithFormat:@"%.2f%%", value];
 }
 
+- (UIColor *)healthColor {
+    if (_designCapacity <= 0 || _fullChargeCapacity <= 0) return UIColor.secondaryLabelColor;
+    double value = ((double)_fullChargeCapacity / (double)_designCapacity) * 100.0;
+
+    if (value > 85.0) return UIColor.systemGreenColor;
+    if (value >= 80.0) return UIColor.systemYellowColor;
+    if (value >= 50.0) return UIColor.systemOrangeColor;
+    return UIColor.systemRedColor;
+}
+
 - (NSString *)wearText {
     if (_designCapacity <= 0 || _fullChargeCapacity <= 0) return @"Недоступно";
     NSInteger lost = MAX(0, _designCapacity - _fullChargeCapacity);
