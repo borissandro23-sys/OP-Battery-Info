@@ -10,7 +10,7 @@
     NSArray *original = %orig;
     if (![original isKindOfClass:NSArray.class]) return original;
 
-    NSString *className = NSStringFromClass(self.class);
+    NSString *className = NSStringFromClass([(NSObject *)self class]);
     if ([className rangeOfString:@"BatteryHealth" options:NSCaseInsensitiveSearch].location == NSNotFound) {
         return original;
     }
