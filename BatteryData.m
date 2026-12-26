@@ -23,7 +23,7 @@ static NSNumber *OPNumberFromDictionary(NSDictionary *dict, NSArray<NSString *> 
 
     for (NSString *serviceName in services) {
         io_service_t service = IOServiceGetMatchingService(
-            kIOMasterPortDefault, IOServiceMatching(serviceName.UTF8String)
+            MACH_PORT_NULL, IOServiceMatching(serviceName.UTF8String)
         );
         if (!service) continue;
 
